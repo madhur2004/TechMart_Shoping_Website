@@ -4,11 +4,11 @@ import { Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 
-import Home from "./pages/home";
-import Wishlist from "./app/wishlist/wishlist";
-import Cart from "./app/cart/cart";
-import Login from "./app/login/login";
-import Product from "./app/product/[id]/product";
+import Home from "./pages/Home";
+import Wishlist from "./app/wishlist/Wishlist";
+import Cart from "./app/cart/Cart";
+import Login from "./app/login/Login";
+import Product from "./app/product/[id]/Product";
 import ProductCard from "./components/ProductCard";
 
 function App() {
